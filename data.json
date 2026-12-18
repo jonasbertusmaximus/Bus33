@@ -1,10 +1,10 @@
 [
   {
-    "key": "Klosbach_2026-12-17T10:27:00+0100",
+    "key": "Klosbach_2026-12-18T05:44:00+0100",
     "stop": "Klosbach",
-    "planned": "2026-12-17T09:27:00.000Z",
+    "planned": "2026-12-18T04:44:00.000Z",
     "delay": 0,
-    "direction": "Zürich, Triemli",
+    "direction": "Zürich, Hegibachplatz",
     "category": "B",
     "departed": true
   }
