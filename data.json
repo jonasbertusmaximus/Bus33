@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "key": "Klosbach_2026-12-24T10:27:00+0100",
+    "stop": "Klosbach",
+    "planned": "2026-12-24T09:27:00.000Z",
+    "delay": 0,
+    "direction": "Zürich, Triemliplatz",
+    "category": "B",
+    "departed": true
+  }
+]
