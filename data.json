@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "key": "Klosbach_2027-01-02T04:39:00+0100",
+    "stop": "Klosbach",
+    "planned": "2027-01-02T03:39:00.000Z",
+    "delay": 0,
+    "direction": "Zürich, Seilbahn Rigiblick",
+    "category": "BN",
+    "departed": true
+  }
+]
